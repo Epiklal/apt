@@ -1,0 +1,5 @@
+# GitHub-Repos, deren neuestes Release ein .deb enthaelt - eins pro Zeile
+Epiklal/splitplay-online
+Epiklal/lintask
+Epiklal/multitheme
+Epiklal/jellyfin-client-lite
