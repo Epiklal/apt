@@ -1,0 +1,7 @@
+# Paketquelle von Epiklal (splitplay, lintask, multitheme, jellyfin-client-lite)
+# https://epiklal.github.io/apt
+Types: deb
+URIs: https://epiklal.github.io/apt
+Suites: stable
+Components: main
+Signed-By: /usr/share/keyrings/epiklal-archive-keyring.gpg

@@ -1,0 +1,123 @@
+Package: jellyfin-client-lite
+Architecture: all
+Version: 0.3.3
+Priority: optional
+Section: sound
+Maintainer: ketchupboy
+Depends: python3 (>= 3.10), python3-textual (>= 2.1) | python3-venv, python3-requests, mpv
+Recommends: mpv-mpris, playerctl, python3-pil
+Conflicts: jellyfin-tui-lite
+Replaces: jellyfin-tui-lite
+Filename: pool/jellyfin-client-lite/jellyfin-client-lite_0.3.3_all.deb
+Size: 45924
+MD5sum: 190c41be48683311651ee849c9299637
+SHA1: eca228fcc7e249432ca0688ce6eba063dc2b1d27
+SHA256: a1b574e155c8fbb4e5ae982d7103b82ac358841f98b34632682b632b571a50f1
+SHA512: a9809118d6f5eceba0d9717a42c1a7f2c550776f65c146541b919cad0817843517c0f36954a64b4c23f3012baa485a47c6e786162f953877e2baae2f40f6c358
+Homepage: https://github.com/Epiklal/jellyfin-client-lite
+Description: tiny terminal music player for Jellyfin
+ Shuffles your whole Jellyfin music library in the terminal. Playback is
+ done by mpv without transcoding, so it stays light on CPU and RAM.
+ .
+ With mpv-mpris installed, media keys and the desktop's media widget work.
+ Reports playback to the server (play counts, statistics) and can
+ optionally show what you are listening to in Discord.
+ .
+ Installs its own APT source, so updates arrive with the normal system
+ updates.
+
+Package: lintask
+Architecture: all
+Version: 1.3.4
+Priority: optional
+Section: utils
+Maintainer: Epiklal <Epiklal@users.noreply.github.com>
+Installed-Size: 900
+Provides: wintaskmanager
+Depends: python3 (>= 3.9), python3-venv, python3-psutil, libxcb-cursor0, libxkbcommon-x11-0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render-util0, libxcb-shape0, libxcb-sync1, libxcb-xfixes0, libxcb-xinerama0, libxcb-xkb1, libxcb-util1, libegl1, libgl1, libopengl0, libfontconfig1, libfreetype6, libdbus-1-3, libxrender1, libxi6, libsm6, libice6, libglib2.0-0t64 | libglib2.0-0
+Recommends: python3-pyside6.qtcore (>= 6.6), python3-pyside6.qtgui (>= 6.6), python3-pyside6.qtwidgets (>= 6.6), qt6-svg-plugins, libwayland-client0, libwayland-cursor0, libwayland-egl1, smartmontools, dmidecode, lm-sensors, pciutils, sudo, sysbench, fio, glmark2-x11 | glmark2, qt6-wayland
+Suggests: docker.io, nvidia-smi
+Conflicts: wintaskmanager
+Replaces: wintaskmanager
+Filename: pool/lintask/lintask_1.3.4_all.deb
+Size: 175704
+MD5sum: 0c3b7d8f00b1ff456d278740d9c249f0
+SHA1: c385c3f63678572ac3c48b17b123bdacd35c3ffb
+SHA256: 6b39e5312e24aff6e1d0e1177080d0609d2e77ba75cbf6492ca7814117e63983
+SHA512: df9fe18fa40d60a51856de39f887f929101e850a1be5ceaf760862663772134c2de151338dde73880028073cfe959c3679d760919e3d106be23051d9509a0c41
+Homepage: https://github.com/Epiklal/lintask
+Description: Task manager for Linux
+ Graphical task manager with the look of Windows 10/11 (Qt 6 / PySide6):
+ processes, performance (CPU, memory, disks, network, GPU), autostart,
+ services, benchmarks, Docker containers and remote monitoring of other
+ machines. The interface is available in German and English.
+ .
+ The package installs the program to /usr/share/lintask, the
+ "lintask" launcher, a menu entry, the helper for SMART and
+ memory data and a (disabled) systemd service "lintask-server"
+ for the remote monitoring server mode.
+ .
+ PySide6 comes from the system packages (Debian). Where there are none
+ (Ubuntu, Linux Mint), the installation creates a virtual environment in
+ /opt/lintask/venv and downloads PySide6 from pypi.org - this
+ needs an Internet connection once.
+
+Package: multitheme
+Architecture: all
+Version: 1.2.1
+Priority: optional
+Section: kde
+Maintainer: Epiklal <86473518+Epiklal@users.noreply.github.com>
+Installed-Size: 84
+Depends: python3, plasma-workspace (>= 4:6.0)
+Recommends: kdialog
+Filename: pool/multitheme/multitheme_1.2.1_all.deb
+Size: 20408
+MD5sum: 410bec15d78ffa73491d3c92230a3724
+SHA1: fd32777c24193bc8ace47156e1acf1c02537a1a2
+SHA256: f8c3410d76caf6f3f08ddb2adde8605a76d6325a4d476151b67a0797cb208c95
+SHA512: 7d1f208eeae53ed14361d476f01ab017ae7dec433628cdc1393909d561fcf7451cf5e08b26ecaa0a9199bd0e5c729fe8dd9475798312f06bdc584a8bd623f724
+Homepage: https://github.com/Epiklal/multitheme
+Description: switch between several complete KDE Plasma desktops
+ Multitheme saves several complete Plasma "worlds" - panels, widgets,
+ wallpaper, colors, icons, accent color, terminal settings and autostart -
+ and switches between them with one click from a panel widget or with the
+ "multitheme" command.
+
+Package: splitplay
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: games
+Maintainer: Epiklal <noreply@github.com>
+Installed-Size: 360
+Depends: python3,
+ python3 (>= 3.11) | python3-tomli,
+ python3-gi,
+ gir1.2-gstreamer-1.0,
+ python3-evdev,
+ python3-tk,
+ gstreamer1.0-plugins-base,
+ gstreamer1.0-plugins-good,
+ gstreamer1.0-plugins-bad,
+ gstreamer1.0-plugins-ugly,
+ gstreamer1.0-libav
+Recommends: gamescope,
+ gstreamer1.0-pipewire,
+ pipewire-bin,
+ pulseaudio-utils,
+ xdg-desktop-portal
+Filename: pool/splitplay-online/splitplay_1.0.0_all.deb
+Size: 65156
+MD5sum: 7f40b36bcddbed424e5c703292339b2a
+SHA1: fd82478d362345f4d7421fb8c3efb867bbaa41c3
+SHA256: da8972fee1f6dcf8d797068ec2f8e6768255048be66601cd7312efd559553f00
+SHA512: 5a5034e46505f6cc9eb88a737d26b4bf015f5fcb98ec3efa5013942deee7b5b0e6c6ccfa76c1a7e74e52e033b2f5bf03a4897b6234a507e4f4f9b48c11d1718d
+Homepage: https://github.com/Epiklal/splitplay-online
+Description: Lokale Splitscreen-Spiele online spielen
+ splitplay laesst lokale Splitscreen-Spiele aus Steam online spielen:
+ jeder Mitspieler bekommt seinen eigenen Bildausschnitt im Vollbild und
+ spielt mit Tastatur und Maus als virtuellem Xbox-Controller.
+ .
+ Zum Hosten werden gamescope und PipeWire gebraucht, zum Beitreten nicht.
+
