@@ -62,6 +62,42 @@ Description: Task manager for Linux
  /opt/lintask/venv and downloads PySide6 from pypi.org - this
  needs an Internet connection once.
 
+Package: lintask
+Architecture: all
+Version: 1.3.5
+Priority: optional
+Section: utils
+Maintainer: Epiklal <Epiklal@users.noreply.github.com>
+Installed-Size: 928
+Provides: wintaskmanager
+Depends: python3 (>= 3.9), python3-venv, python3-psutil, libxcb-cursor0, libxkbcommon-x11-0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render-util0, libxcb-shape0, libxcb-sync1, libxcb-xfixes0, libxcb-xinerama0, libxcb-xkb1, libxcb-util1, libegl1, libgl1, libopengl0, libfontconfig1, libfreetype6, libdbus-1-3, libxrender1, libxi6, libsm6, libice6, libglib2.0-0t64 | libglib2.0-0
+Recommends: python3-pyside6.qtcore (>= 6.6), python3-pyside6.qtgui (>= 6.6), python3-pyside6.qtwidgets (>= 6.6), qt6-svg-plugins, libwayland-client0, libwayland-cursor0, libwayland-egl1, smartmontools, dmidecode, lm-sensors, pciutils, sudo, sysbench, fio, glmark2-x11 | glmark2, qt6-wayland
+Suggests: docker.io, nvidia-smi, vkmark
+Conflicts: wintaskmanager
+Replaces: wintaskmanager
+Filename: pool/lintask/lintask_1.3.5_all.deb
+Size: 180872
+MD5sum: 5624ba613f317dfc58500ed95be01f35
+SHA1: 7e2d254b117180344bb52d4ac48fe9c125f57c4d
+SHA256: 6d795ca5eb89d14f8faf248eb2ca7c5e206ac2a6d4cd22be1ae759e653850327
+SHA512: 79cf90d6c4afab37cf09d57582b401137fb239bdd8e3fbfcfda022ee05236ee88ad4d5087d9b5dd90976c7fe2eb4966d812e87e1d25de03cf32abb25272dceba
+Homepage: https://github.com/Epiklal/lintask
+Description: Task manager for Linux
+ Graphical task manager with the look of Windows 10/11 (Qt 6 / PySide6):
+ processes, performance (CPU, memory, disks, network, GPU), autostart,
+ services, benchmarks, Docker containers and remote monitoring of other
+ machines. The interface is available in German and English.
+ .
+ The package installs the program to /usr/share/lintask, the
+ "lintask" launcher, a menu entry, the helper for SMART and
+ memory data and a (disabled) systemd service "lintask-server"
+ for the remote monitoring server mode.
+ .
+ PySide6 comes from the system packages (Debian). Where there are none
+ (Ubuntu, Linux Mint), the installation creates a virtual environment in
+ /opt/lintask/venv and downloads PySide6 from pypi.org - this
+ needs an Internet connection once.
+
 Package: multitheme
 Architecture: all
 Version: 1.2.1
