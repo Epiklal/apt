@@ -7,7 +7,11 @@ SITE=$1 KEYID=$2
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 KEEP=3                                   # so viele Versionen pro Paket behalten
 mkdir -p "$SITE/pool"
-before=$(cd "$SITE/pool" && find . -name '*.deb' | sort | md5sum)
+# Paketliste und die Dateien drumherum, sonst kaemen Aenderungen an Startseite oder epiklal.sources nie an
+stand() {
+    (cd "$SITE" && { find pool -name '*.deb' | sort; cat index.html epiklal.sources epiklal-archive-keyring.gpg 2>/dev/null; } | md5sum)
+}
+before=$(stand)
 
 grep -v '^\s*#' "$ROOT/projects.txt" | while read -r repo; do
     [ -n "$repo" ] || continue
@@ -29,7 +33,9 @@ grep -v '^\s*#' "$ROOT/projects.txt" | while read -r repo; do
     done
 done
 
-after=$(cd "$SITE/pool" && find . -name '*.deb' | sort | md5sum)
+cp "$ROOT/epiklal-archive-keyring.gpg" "$ROOT/epiklal.sources" "$SITE/"
+python3 "$ROOT/scripts/index.py" "$SITE" > "$SITE/index.html"
+after=$(stand)
 if [ "$before" = "$after" ] && [ -f "$SITE/dists/stable/InRelease" ]; then
     echo unchanged
     exit 0
@@ -58,7 +64,5 @@ mv Release.tmp dists/stable/Release
 gpg --batch --yes --local-user "$KEYID" --clearsign -o dists/stable/InRelease dists/stable/Release
 gpg --batch --yes --local-user "$KEYID" -abs -o dists/stable/Release.gpg dists/stable/Release
 
-cp "$ROOT/epiklal-archive-keyring.gpg" "$ROOT/epiklal.sources" .
-python3 "$ROOT/scripts/index.py" "$SITE" > index.html
 touch .nojekyll
 echo changed
