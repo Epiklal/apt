@@ -8,6 +8,7 @@ Eine gemeinsame apt-Paketquelle für alle Projekte von Epiklal – Debian, Ubunt
 | `lintask` | [lintask](https://github.com/Epiklal/lintask) – Task-Manager für Linux |
 | `multitheme` | [multitheme](https://github.com/Epiklal/multitheme) – mehrere KDE-Plasma-Desktops umschalten (Plasma 6) |
 | `jellyfin-client-lite` | [jellyfin-client-lite](https://github.com/Epiklal/jellyfin-client-lite) – Musik-Player für Jellyfin |
+| `keytrid` | [keytrid](https://github.com/Epiklal/keytrid) – Mäuse, Tastaturen, Headsets und Lenkräder von Logitech einstellen |
 
 ## Einrichten (einmal)
 
@@ -24,7 +25,7 @@ sudo apt update
 ## Installieren
 
 ```bash
-sudo apt install splitplay lintask multitheme jellyfin-client-lite
+sudo apt install splitplay lintask multitheme jellyfin-client-lite keytrid
 ```
 
 Updates kommen danach mit `sudo apt upgrade` (oder über Discover).

@@ -58,7 +58,7 @@ apt-ftparchive \
     -o APT::FTPArchive::Release::Codename=stable \
     -o APT::FTPArchive::Release::Architectures="amd64 arm64 all" \
     -o APT::FTPArchive::Release::Components=main \
-    -o APT::FTPArchive::Release::Description="Pakete von Epiklal: splitplay, lintask, multitheme, jellyfin-client-lite" \
+    -o APT::FTPArchive::Release::Description="Pakete von Epiklal: splitplay, lintask, multitheme, jellyfin-client-lite, keytrid" \
     release dists/stable > Release.tmp
 mv Release.tmp dists/stable/Release
 gpg --batch --yes --local-user "$KEYID" --clearsign -o dists/stable/InRelease dists/stable/Release

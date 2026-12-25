@@ -3,3 +3,4 @@ Epiklal/splitplay-online
 Epiklal/lintask
 Epiklal/multitheme
 Epiklal/jellyfin-client-lite
+Epiklal/keytrid
