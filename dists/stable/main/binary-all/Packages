@@ -82,6 +82,38 @@ Description: tiny terminal music player for Jellyfin
  Installs its own APT source, so updates arrive with the normal system
  updates.
 
+Package: keytrid
+Architecture: all
+Version: 0.9.0
+Priority: optional
+Section: utils
+Maintainer: Epiklal <Epiklal@users.noreply.github.com>
+Installed-Size: 760
+Depends: python3 (>= 3.10), python3-venv, python3-evdev, libnotify-bin, libxcb-cursor0, libxkbcommon-x11-0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render-util0, libxcb-shape0, libxcb-sync1, libxcb-xfixes0, libxcb-xinerama0, libxcb-xkb1, libxcb-util1, libegl1, libgl1, libopengl0, libfontconfig1, libfreetype6, libdbus-1-3, libxrender1, libxi6, libsm6, libice6, libglib2.0-0t64 | libglib2.0-0
+Recommends: python3-pyside6.qtcore (>= 6.6), python3-pyside6.qtgui (>= 6.6), python3-pyside6.qtwidgets (>= 6.6), libwayland-client0, libwayland-cursor0, libwayland-egl1, qt6-wayland, fonts-noto-core, pkexec | policykit-1
+Suggests: solaar
+Filename: pool/keytrid/keytrid_0.9.0_all.deb
+Size: 136572
+MD5sum: 58f52e7b909dc6a7ddd376195f44c577
+SHA1: d2fede86b3d91c47fe087dd3ea662bd796ce276b
+SHA256: 71e81ce89289053d17665cf67a765b2565fd4b3ea94ed5a0d4ab293b35d3fdac
+SHA512: d650283a7227543b8cf37814914add5e5ac3e1c804dda6ca5c4f2a26457c026aa6f8316b919922916a7354952826e326b4af4e2cb93d64b86e6e1385c536d8eb
+Homepage: https://github.com/Epiklal/keytrid
+Description: Set up Logitech mice, keyboards, headsets and steering wheels
+ Keytrid changes the lighting, buttons, DPI steps, equalizer and steering
+ range of Logitech devices. Keyboard effects come from a kit or from your own
+ Python code, profiles can switch on when a game starts, and macros can be put
+ on keys, mouse buttons and wheel buttons. The interface is available in
+ English and German.
+ .
+ The package contains a udev rule that lets the logged-in user reach the
+ control channel of these devices.
+ .
+ PySide6 comes from the system packages (Debian). Where there are none
+ (Ubuntu 24.04, Linux Mint), the installation creates an environment in
+ /opt/keytrid/venv and downloads PySide6 from pypi.org, which needs an
+ internet connection once.
+
 Package: lintask
 Architecture: all
 Version: 1.3.4
