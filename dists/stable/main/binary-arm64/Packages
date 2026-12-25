@@ -212,6 +212,28 @@ Description: switch between several complete KDE Plasma desktops
  and switches between them with one click from a panel widget or with the
  "multitheme" command.
 
+Package: multitheme
+Architecture: all
+Version: 1.2.2
+Priority: optional
+Section: kde
+Maintainer: Epiklal <86473518+Epiklal@users.noreply.github.com>
+Installed-Size: 160
+Depends: python3, plasma-workspace (>= 4:6.0)
+Recommends: kdialog
+Filename: pool/multitheme/multitheme_1.2.2_all.deb
+Size: 23160
+MD5sum: af2eb901fc62e06b8680ce755d658860
+SHA1: 857b8d11a1161b46bebfc0c03e0cf71234862d93
+SHA256: 27cf55b4ea347149ca30a22af85f5273f20b3c87bf8afbd7680c617f6c99302a
+SHA512: fd3e4a2a8dd3fd91d6eca4b5df24e171cced11b91aab6c7e52f900cf4180c38aba290f5da872a449d08494d74b4c43be98b7fc37d9d66987dda2c61ec67760c7
+Homepage: https://github.com/Epiklal/multitheme
+Description: switch between several complete KDE Plasma desktops
+ Multitheme saves several complete Plasma "worlds" - panels, widgets,
+ wallpaper, colors, icons, accent color, terminal settings and autostart -
+ and switches between them with one click from a panel widget or with the
+ "multitheme" command.
+
 Package: splitplay
 Architecture: all
 Version: 1.0.0
@@ -278,6 +300,43 @@ MD5sum: 01fb9d418896da7140cc784ad729cd6e
 SHA1: 43c40fc9b464c50155d9e68dffb2dd5eda9604d4
 SHA256: b6f5f8736d377e58f4abdf92c8e26cb48b7b1ce0f2c48b50d16c88592d642ac9
 SHA512: b59486c95662a0eca42cd3c7df0f47d6a0ca35e794148474b14bc1e1c1e57d2bb8d3c28c322c7d7155293a67523fdbc00b2109f7281199bb6a9c3eb938efff34
+Homepage: https://github.com/Epiklal/splitplay-online
+Description: Lokale Splitscreen-Spiele online spielen
+ splitplay laesst lokale Splitscreen-Spiele aus Steam online spielen:
+ jeder Mitspieler bekommt seinen eigenen Bildausschnitt im Vollbild und
+ spielt mit Tastatur und Maus als virtuellem Xbox-Controller.
+ .
+ Zum Hosten werden gamescope und PipeWire gebraucht, zum Beitreten nicht.
+
+Package: splitplay
+Architecture: all
+Version: 1.0.2
+Priority: optional
+Section: games
+Maintainer: Epiklal <noreply@github.com>
+Installed-Size: 360
+Depends: python3,
+ python3 (>= 3.11) | python3-tomli,
+ python3-gi,
+ gir1.2-gstreamer-1.0,
+ python3-evdev,
+ python3-tk,
+ gstreamer1.0-plugins-base,
+ gstreamer1.0-plugins-good,
+ gstreamer1.0-plugins-bad,
+ gstreamer1.0-plugins-ugly,
+ gstreamer1.0-libav
+Recommends: gamescope,
+ gstreamer1.0-pipewire,
+ pipewire-bin,
+ pulseaudio-utils,
+ xdg-desktop-portal
+Filename: pool/splitplay-online/splitplay_1.0.2_all.deb
+Size: 66428
+MD5sum: 2f74b7737133293ddd1e40e46392c4b8
+SHA1: 68dbe91d9ebcae08355012365810a64f5041466d
+SHA256: 9dc6a5e421eb7598681a82c1fca2eedd7d85ef918cd6b24a0b3e68f803cbd74d
+SHA512: 95bc1c9f3ea0f064194a6196d7438bd69c56f2c4d9152e502ab685d364932f01591dcafb01bee6f42eb3f5884e71bb5ee6c2ed6e9f9bdaaf761d026cde2a7ab7
 Homepage: https://github.com/Epiklal/splitplay-online
 Description: Lokale Splitscreen-Spiele online spielen
  splitplay laesst lokale Splitscreen-Spiele aus Steam online spielen:
