@@ -116,42 +116,6 @@ Description: Set up Logitech mice, keyboards, headsets and steering wheels
 
 Package: lintask
 Architecture: all
-Version: 1.3.4
-Priority: optional
-Section: utils
-Maintainer: Epiklal <Epiklal@users.noreply.github.com>
-Installed-Size: 900
-Provides: wintaskmanager
-Depends: python3 (>= 3.9), python3-venv, python3-psutil, libxcb-cursor0, libxkbcommon-x11-0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render-util0, libxcb-shape0, libxcb-sync1, libxcb-xfixes0, libxcb-xinerama0, libxcb-xkb1, libxcb-util1, libegl1, libgl1, libopengl0, libfontconfig1, libfreetype6, libdbus-1-3, libxrender1, libxi6, libsm6, libice6, libglib2.0-0t64 | libglib2.0-0
-Recommends: python3-pyside6.qtcore (>= 6.6), python3-pyside6.qtgui (>= 6.6), python3-pyside6.qtwidgets (>= 6.6), qt6-svg-plugins, libwayland-client0, libwayland-cursor0, libwayland-egl1, smartmontools, dmidecode, lm-sensors, pciutils, sudo, sysbench, fio, glmark2-x11 | glmark2, qt6-wayland
-Suggests: docker.io, nvidia-smi
-Conflicts: wintaskmanager
-Replaces: wintaskmanager
-Filename: pool/lintask/lintask_1.3.4_all.deb
-Size: 175704
-MD5sum: 0c3b7d8f00b1ff456d278740d9c249f0
-SHA1: c385c3f63678572ac3c48b17b123bdacd35c3ffb
-SHA256: 6b39e5312e24aff6e1d0e1177080d0609d2e77ba75cbf6492ca7814117e63983
-SHA512: df9fe18fa40d60a51856de39f887f929101e850a1be5ceaf760862663772134c2de151338dde73880028073cfe959c3679d760919e3d106be23051d9509a0c41
-Homepage: https://github.com/Epiklal/lintask
-Description: Task manager for Linux
- Graphical task manager with the look of Windows 10/11 (Qt 6 / PySide6):
- processes, performance (CPU, memory, disks, network, GPU), autostart,
- services, benchmarks, Docker containers and remote monitoring of other
- machines. The interface is available in German and English.
- .
- The package installs the program to /usr/share/lintask, the
- "lintask" launcher, a menu entry, the helper for SMART and
- memory data and a (disabled) systemd service "lintask-server"
- for the remote monitoring server mode.
- .
- PySide6 comes from the system packages (Debian). Where there are none
- (Ubuntu, Linux Mint), the installation creates a virtual environment in
- /opt/lintask/venv and downloads PySide6 from pypi.org - this
- needs an Internet connection once.
-
-Package: lintask
-Architecture: all
 Version: 1.3.5
 Priority: optional
 Section: utils
@@ -205,6 +169,42 @@ MD5sum: 659ce7fbe58c60a810e0ce3c2de6ca1d
 SHA1: 81d5b79daa9c28bf50eaa939ab9ca490af3f80f4
 SHA256: 156ba437b960ffe06eff01fbdd4e093526aa6785253602e0d6ff9521eca8b3f6
 SHA512: f06cc91102e20889bb597508e127c29bdb67a75d787b8c2e9b5acc8e9ef81d1e813f8b4d0a493a0b02da23df18dabf667b70bfceddafe39402a33fac5913546a
+Homepage: https://github.com/Epiklal/lintask
+Description: Task manager for Linux
+ Graphical task manager with the look of Windows 10/11 (Qt 6 / PySide6):
+ processes, performance (CPU, memory, disks, network, GPU), autostart,
+ services, benchmarks, Docker containers and remote monitoring of other
+ machines. The interface is available in German and English.
+ .
+ The package installs the program to /usr/share/lintask, the
+ "lintask" launcher, a menu entry, the helper for SMART and
+ memory data and a (disabled) systemd service "lintask-server"
+ for the remote monitoring server mode.
+ .
+ PySide6 comes from the system packages (Debian). Where there are none
+ (Ubuntu, Linux Mint), the installation creates a virtual environment in
+ /opt/lintask/venv and downloads PySide6 from pypi.org - this
+ needs an Internet connection once.
+
+Package: lintask
+Architecture: all
+Version: 1.3.7
+Priority: optional
+Section: utils
+Maintainer: Epiklal <Epiklal@users.noreply.github.com>
+Installed-Size: 1084
+Provides: wintaskmanager
+Depends: python3 (>= 3.9), python3-venv, python3-psutil, libxcb-cursor0, libxkbcommon-x11-0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render-util0, libxcb-shape0, libxcb-sync1, libxcb-xfixes0, libxcb-xinerama0, libxcb-xkb1, libxcb-util1, libegl1, libgl1, libopengl0, libfontconfig1, libfreetype6, libdbus-1-3, libxrender1, libxi6, libsm6, libice6, libglib2.0-0t64 | libglib2.0-0
+Recommends: python3-pyside6.qtcore (>= 6.6), python3-pyside6.qtgui (>= 6.6), python3-pyside6.qtwidgets (>= 6.6), qt6-svg-plugins, libwayland-client0, libwayland-cursor0, libwayland-egl1, smartmontools, dmidecode, lm-sensors, pciutils, sudo, sysbench, fio, glmark2-x11 | glmark2, qt6-wayland
+Suggests: docker.io, nvidia-smi, vkmark
+Conflicts: wintaskmanager
+Replaces: wintaskmanager
+Filename: pool/lintask/lintask_1.3.7_all.deb
+Size: 212260
+MD5sum: a4c89c31578c96bb724dfa0913747f31
+SHA1: 82d769de165f63df6d7162b2f66f56db552adfbb
+SHA256: 168413cbfa81b135004dbef6e7dce34582e90ab507993f41b26296974850b2e8
+SHA512: 492cda84048aec1814ca480dc834fca27385c407bf1727e48227935ce1a581aad3d505a4029bb2a46d9822c77d46bb9214fd0dfeab3e93eb92cfec245b0c2d55
 Homepage: https://github.com/Epiklal/lintask
 Description: Task manager for Linux
  Graphical task manager with the look of Windows 10/11 (Qt 6 / PySide6):
